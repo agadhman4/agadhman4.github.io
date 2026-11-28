@@ -10,11 +10,9 @@ permalink: /projects.html
 
 ### [The moments and asymptotic spectral distribution of the Grassmannian ensemble](https://arxiv.org/html/2611.27914v1)
 
-Preprint · November 2026 · arXiv:2611.27914
-
 Aryan Gadhave, Asghar Ghorbanpour, Liam Hickey, Masoud Khalkhali, Allison Klingler, Nathan Pagliaroli and Andrew Parks.
 
-We study random density matrices associated with random quantum subspaces, derive moment formulae using Weingarten calculus, establish limiting spectral laws, and compute asymptotic average entanglement entropy.
+We study density matrices associated with random quantum subspaces, derive moment formulae using Weingarten calculus, establish limiting spectral laws, and compute the asymptotic average entanglement entropy.
 
 [Read paper](https://arxiv.org/html/2611.27914v1) · [PDF](https://arxiv.org/pdf/2611.27914v1)
 
