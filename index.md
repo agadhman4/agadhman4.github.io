@@ -10,7 +10,7 @@ The pace of recent advances in AI, particularly in mathematical reasoning, has c
 
 Alongside Part III, I'm actively upskilling in technical AI safety. I've self-studied parts of the [ARENA curriculum](https://www.arena.education/), focusing on transformer interpretability and reinforcement learning, and am trying to regularly attend events at the Cambridge AI Safety Hub. I'm particularly interested in theoretical alignment and model evaluations. I intend to use this website to document my progress and share projects as I continue to develop my AI safety portfolio.
 
-[Email](mailto:ag2381@cam.ac.uk) · [GitHub](https://github.com/agadhman4)
+[Email](mailto:ag2381@cam.ac.uk) · [GitHub](https://github.com/agadhman4) · [CV](/Aryan_Gadhave_CV.pdf)
 
 ---
 
