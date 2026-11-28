@@ -12,8 +12,6 @@ My current studies at Cambridge, alongside independent work in AI safety.
 
 ## Part III Mathematics
 
-University of Cambridge · 2026–2027
-
 - Advanced Probability
 - Modern Statistical Methods
 - Robust Statistics
