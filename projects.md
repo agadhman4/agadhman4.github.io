@@ -1,29 +1,43 @@
 ---
 layout: page
-title: Projects | Aryan Gadhave
+title: Research & Projects | Aryan Gadhave
 permalink: /projects.html
 ---
 
-# Projects
+# Research & Projects
 
-Some of my mathematical computing projects.
+## Research
 
-## Markov Chain Monte Carlo
+### [The moments and asymptotic spectral distribution of the Grassmannian ensemble](https://arxiv.org/html/2611.27914v1)
+
+Preprint · November 2026 · arXiv:2611.27914
+
+Aryan Gadhave, Asghar Ghorbanpour, Liam Hickey, Masoud Khalkhali, Allison Klingler, Nathan Pagliaroli and Andrew Parks.
+
+We study random density matrices associated with random quantum subspaces, derive moment formulae using Weingarten calculus, establish limiting spectral laws, and compute asymptotic average entanglement entropy.
+
+[Read paper](https://arxiv.org/html/2611.27914v1) · [PDF](https://arxiv.org/pdf/2611.27914v1)
+
+---
+
+## Mathematical projects
+
+### Markov Chain Monte Carlo
 
 [Code and write-up](/downloads/Markov_Chain_Monte_Carlo.zip)
 
-## Percolation and the Invasion Process
+### Percolation and the Invasion Process
 
 [Code and write-up](/downloads/Percolation_and_the_Invasion_Process.zip)
 
-## The Galois Group of a Polynomial
+### The Galois Group of a Polynomial
 
 [Code and write-up](/downloads/The_Galois_Group_of_a_Polynomial.zip)
 
-## Permutation Groups
+### Permutation Groups
 
 [Code and write-up](/downloads/Permutation_Groups.zip)
 
-## Non-Euclidean Geometry
+### Non-Euclidean Geometry
 
 [GitHub](https://github.com/agadhman4/Non-Euclidean-Geometry)
