@@ -17,6 +17,7 @@ My current studies at Cambridge, alongside independent work in AI safety.
 - Robust Statistics
 - Analysis of PDEs
 - Information Theory
+- Theory of Deep Learning
 
 ---
 
