@@ -4,17 +4,11 @@ title: Aryan Gadhave
 permalink: /index.html
 ---
 
-# Hi, I'm Aryan.
+I'm studying Part III Mathematics at St John's College, Cambridge. I achieved a First Class in all three undergraduate years, ranking 18th out of 256 in my final year. Previously, I worked on a research project in quantum information theory through the Fields Undergraduate Summer Research Program, and spent a summer as a quantitative strategist intern at Goldman Sachs.
 
-I'm studying Part III Mathematics at St John's College, Cambridge. I achieved a First Class in all three undergraduate years, ranking 18th out of 256 in my final year, and am a Martingale Scholar for Part III.
+I'm actively upskilling in AI safety and am very interested in using my background in mathematics and statistics to contribute to technical alignment research. I intend to use this website to document my progress, share projects and write about my evolving views on AI safety.
 
-I'm actively upskilling in AI safety and am interested in using my background in mathematics and statistics to contribute to technical alignment research.
-
-I've self-studied parts of the [ARENA curriculum](https://www.arena.education/), including implementing transformers from scratch, reinforcement learning (DQN, PPO and RLHF), and model evaluation frameworks.
-
-Previously, I worked on random matrix theory and quantum information through the Fields Undergraduate Summer Research Program, and spent a summer as a quantitative strat intern at Goldman Sachs.
-
-[Email](mailto:ag2381@cam.ac.uk) · [GitHub](https://github.com/agadhman4) · [Paper](https://arxiv.org/html/2611.27914v1)
+[Email](mailto:ag2381@cam.ac.uk) · [GitHub](https://github.com/agadhman4) 
 
 ---
 
