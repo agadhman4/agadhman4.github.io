@@ -4,9 +4,7 @@ title: Research & Projects | Aryan Gadhave
 permalink: /projects.html
 ---
 
-# Research & Projects
-
-## Research
+# Research & Projects## Research publications
 
 ### [The moments and asymptotic spectral distribution of the Grassmannian ensemble](https://arxiv.org/html/2611.27914v1)
 
