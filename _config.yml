@@ -1,0 +1,7 @@
+title: Aryan Gadhave
+url: https://agadhman4.github.io
+baseurl: ""
+markdown: kramdown
+permalink: /writing/:title/
+exclude:
+  - README.md
