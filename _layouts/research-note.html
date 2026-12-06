@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{ page.title | escape }} | Aryan Gadhave</title>
+<link rel="stylesheet" href="{{ '/style.css' | relative_url }}">
+<style>
+.research-note { padding-top: 38px; }
+.research-note .back { font-size: 14px; color: var(--muted); display: inline-block; margin-bottom: 24px; }
+.research-note h2 { padding-top: 22px; border-top: 1px solid var(--line); margin-top: 38px; }
+.research-note h3 { margin-top: 25px; }
+.research-note img { display: block; max-width: 100%; height: auto; margin: 24px auto 8px; }
+.research-note p:has(> img) + p { font-size: 14px; color: var(--muted); line-height: 1.55; }
+.research-note table { border-collapse: collapse; display: block; width: 100%; overflow-x: auto; margin: 22px 0; font-size: 15px; }
+.research-note th, .research-note td { padding: 9px 12px; border-bottom: 1px solid var(--line); text-align: left; }
+.research-note th { background: #f3f6f7; font-weight: 600; }
+.research-note .equation { overflow-x: auto; margin: 18px 0; text-align: center; }
+.research-note math { margin: 10px auto; }
+@media(max-width:620px) { .research-note { padding-top: 25px; } .research-note table { font-size: 13px; } .research-note th, .research-note td { padding: 7px 8px; } }
+</style>
+</head>
+<body><a class="skip" href="#main">Skip to content</a><div class="page">
+<header><a class="wordmark" href="/">Aryan Gadhave</a><nav aria-label="Main navigation"><a href="/">About</a><a href="/projects.html" aria-current="page">Research &amp; Projects</a></nav></header>
+<main id="main" class="essay research-note"><a class="back" href="/projects.html">← Research &amp; Projects</a><article>{{ content }}</article></main>
+<footer><span>Aryan Gadhave</span></footer></div></body>
+</html>

@@ -18,6 +18,18 @@ We study density matrices associated with random quantum subspaces, derive momen
 
 ---
 
+## AI safety projects
+
+### [Do linear deception probes detect deception or context?](/projects/deception-probes/)
+
+*December 2026 · Research note*
+
+A small-scale replication and extension of Apollo Research's deception detection study using Qwen2.5-7B-Instruct, focusing on generalisation, contextual confounding and calibration.
+
+[Read the write-up](/projects/deception-probes/)
+
+---
+
 ## Mathematical projects
 
 ### Markov Chain Monte Carlo
