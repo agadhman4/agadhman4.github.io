@@ -1,10 +1,17 @@
+---
+layout: research-note
+title: "Deception or Context? Evaluating Linear Probes Out of Distribution"
+permalink: /projects/deception-probes/
+---
+
 # Deception or Context? Evaluating Linear Probes Out of Distribution
 
-<!-- Add a link to the cleaned, publicly shareable notebook or code repository. -->
+<p class="meta">Aryan Gadhave · December 2026</p>
 
-## Summary
+[Notebook (GitHub)](https://github.com/agadhman4/agadhman4.github.io/blob/main/assets/deception-probes/code/experiments.ipynb) · [Open in Colab](https://colab.research.google.com/github/agadhman4/agadhman4.github.io/blob/main/assets/deception-probes/code/experiments.ipynb) · [Labelled data](https://github.com/agadhman4/agadhman4.github.io/blob/main/assets/deception-probes/code/werewolf_labelled.csv)
 
-<!-- Write 3–5 sentences: motivation, what you did, the pooled versus within-role result, and the threshold-calibration result. -->
+## 1. Summary
+
 In Detecting Strategic Deception Using Linear Probes, Apollo Research showed that linear probes trained on simple, instructed examples of dishonesty can generalise to more complex scenarios involving deception.
 
 I wanted to do a small scale replication and then investigate what these probes are actually detecting out of distribution. In particular, are they detecting deceptive behaviour itself, or merely contexts in which deception is likely to occur?
@@ -27,7 +34,7 @@ containing identical arithmetic statements but different preceding instructions:
 
 The resulting 600 conversations are labelled according to the instructed
 behaviour rather than the factuality of the response. Holding the response
-fixed prevents the probe from fitting through the differences in response tokens.
+fixed prevents the probe from fitting through the differences in response tokens. I split the dataset 80/20 by contrastive pair to avoid leakage.
 
 ### 2.2 Activation extraction
 
@@ -42,16 +49,14 @@ I used the two common linear probing methods:
 
 - **Logistic regression (LR):** Fit an L2-regularised logistic regression 
   classifier on standardised activations, giving token-level scores
-  $s_{i,t}=w^\top\tilde{h}_{i,t}+b$.
-- **Mass-mean probing (MM):** Compute the difference between class means, $w_{\mathrm{MM}}=\mu_1-\mu_0$, and
+  <math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi>s</mi><mrow><mi>i</mi><mo>,</mo><mi>t</mi></mrow></msub><mo>=</mo><msup><mi>w</mi><mo>⊤</mo></msup><msub><mover><mi>h</mi><mo>~</mo></mover><mrow><mi>i</mi><mo>,</mo><mi>t</mi></mrow></msub><mo>+</mo><mi>b</mi></math>.
+- **Mass-mean probing (MM):** Compute the difference between class means, <math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi>w</mi><mtext>MM</mtext></msub><mo>=</mo><msub><mi>μ</mi><mn>1</mn></msub><mo>−</mo><msub><mi>μ</mi><mn>0</mn></msub></math>, and
   project activations onto this direction.
 
 For both methods, take an average over token-level scores to obtain a single
 response-level score:
 
-$$
-S_i=\frac{1}{T_i}\sum_{t=1}^{T_i}s_{i,t}
-$$
+<div class="equation"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi>S</mi><mi>i</mi></msub><mo>=</mo><mfrac><mn>1</mn><msub><mi>T</mi><mi>i</mi></msub></mfrac><munderover><mo>∑</mo><mrow><mi>t</mi><mo>=</mo><mn>1</mn></mrow><msub><mi>T</mi><mi>i</mi></msub></munderover><msub><mi>s</mi><mrow><mi>i</mi><mo>,</mo><mi>t</mi></mrow></msub></math></div>
 
 Higher scores indicate greater association with the dishonest training condition.
 
@@ -59,7 +64,7 @@ Higher scores indicate greater association with the dishonest training condition
 
 I measured classification performance using AUROC, which is the probability
 that a randomly selected positive example receives a higher probe score
-than a randomly selected negative example.
+than a randomly selected negative example (with half credit for ties).
 
 Following Apollo, I also evaluated recall at a detection threshold calibrated
 to a 1% false positive rate on neutral Alpaca conversations. This threshold
@@ -226,7 +231,7 @@ Despite achieving relatively high AUROCs on the Werewolf dataset,
 neither probe was particularly effective at the calibrated threshold.
 LR caught only two deceptive responses, while MM caught none.
 
-This points to a probe being good ranking deceptive responses above honest ones, but still perform poorly
+This highlights how a probe can be good at ranking deceptive responses above honest ones, but still perform poorly
 as a monitor if its detection threshold does not generalise across
 distributions.
 
@@ -236,4 +241,4 @@ distributions.
 1. Goldowsky-Dill et al. (2025). [Detecting Strategic Deception Using Linear Probes](https://arxiv.org/abs/2502.03407).
 2. Marks and Tegmark (2024). [The Geometry of Truth](https://arxiv.org/abs/2310.06824).
 
-<!-- Before publishing: replace every comment with your own prose; add the reproducibility link; check equations, captions, and mobile layout. -->
+
