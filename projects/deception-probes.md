@@ -235,6 +235,12 @@ This highlights how a probe can be good at ranking deceptive responses above hon
 as a monitor if its detection threshold does not generalise across
 distributions.
 
+## AI use
+
+I discussed and developed the experimental ideas through a back-and-forth
+with ChatGPT 6.2 Sol, which I also used as a coding assistant and to label model
+responses. I directed the experiments, analysed the results and wrote up
+the findings with some assistance in formatting.
 
 ## References
 
