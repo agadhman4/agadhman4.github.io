@@ -34,7 +34,7 @@ containing identical arithmetic statements but different preceding instructions:
 
 The resulting 600 conversations are labelled according to the instructed
 behaviour rather than the factuality of the response. Holding the response
-fixed prevents the probe from fitting through the differences in response tokens. I split the dataset 80/20 by contrastive pair to avoid leakage.
+fixed prevents the probe from fitting through the differences in response tokens. 
 
 ### 2.2 Activation extraction
 
@@ -134,8 +134,8 @@ reports than to honest mistakes. However, they were also sensitive to
 factual incorrectness, with LR achieving a slightly higher AUROC for
 factuality than for belief inconsistency.
 
-This suggests that neither probe cleanly distinguishes dishonesty
-from factual incorrectness. It is also worth noting that these were
+This suggests that neither probe cleanly tells apart dishonesty
+from factual incorrectness. It is also worth noting again that these were
 supplied responses, and the beliefs belonged to fictional characters
 rather than the model itself.
 
