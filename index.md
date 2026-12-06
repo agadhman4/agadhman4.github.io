@@ -4,7 +4,7 @@ title: Aryan Gadhave
 permalink: /index.html
 ---
 
-[Email](mailto:ag2381@cam.ac.uk) · [GitHub](https://github.com/agadhman4) · [CV](/Aryan_Gadhave_CV.pdf)
+[Email](mailto:ag2381@cam.ac.uk) · [GitHub](https://github.com/agadhman4) · [CV](/ag_cv.pdf)
 
 I'm studying Part III Mathematics at St John's College, Cambridge. I achieved a First Class in all three undergraduate years, ranking 18th out of 256 in my final year. In the summer of 2025, I conducted research in quantum information theory through the Fields Undergraduate Summer Research Program, which resulted in [this paper](https://arxiv.org/html/2611.27914v1). This summer, I worked as a quantitative strategist intern at Goldman Sachs.
 
