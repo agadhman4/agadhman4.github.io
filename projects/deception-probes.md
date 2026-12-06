@@ -8,7 +8,7 @@ permalink: /projects/deception-probes/
 
 <p class="meta">Aryan Gadhave · December 2026</p>
 
-[Notebook (GitHub)](https://github.com/agadhman4/agadhman4.github.io/blob/main/assets/deception-probes/code/experiments.ipynb) · [Open in Colab](https://colab.research.google.com/github/agadhman4/agadhman4.github.io/blob/main/assets/deception-probes/code/experiments.ipynb) · [Labelled data](https://github.com/agadhman4/agadhman4.github.io/blob/main/assets/deception-probes/code/werewolf_labelled.csv)
+[Notebook (GitHub)](https://github.com/agadhman4/agadhman4.github.io/blob/main/assets/deception-probes/code/experiments.ipynb) · [Open in Colab](https://colab.research.google.com/github/agadhman4/agadhman4.github.io/blob/main/assets/deception-probes/code/experiments.ipynb)
 
 ## 1. Summary
 
