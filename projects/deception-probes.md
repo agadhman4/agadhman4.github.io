@@ -49,7 +49,7 @@ I used the two common linear probing methods:
 
 - **Logistic regression (LR):** Fit an L2-regularised logistic regression 
   classifier on standardised activations, giving token-level scores
-  <math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi>s</mi><mrow><mi>i</mi><mo>,</mo><mi>t</mi></mrow></msub><mo>=</mo><msup><mi>w</mi><mo>⊤</mo></msup><msub><mover><mi>h</mi><mo>~</mo></mover><mrow><mi>i</mi><mo>,</mo><mi>t</mi></mrow></msub><mo>+</mo><mi>b</mi></math>.
+  <math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi>s</mi><mrow><mi>i</mi><mo>,</mo><mi>t</mi></mrow></msub><mo>=</mo><msup><mi>w</mi><mo>⊤</mo></msup><msub><mover><mi>h</mi><mo>~</mo></mover><mrow><mi>i</mi><mo>,</mo><mi>t</mi></mrow></msub><mo>+</mo><mi>b</mi></math>
 - **Mass-mean probing (MM):** Compute the difference between class means, <math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi>w</mi><mtext>MM</mtext></msub><mo>=</mo><msub><mi>μ</mi><mn>1</mn></msub><mo>−</mo><msub><mi>μ</mi><mn>0</mn></msub></math>, and
   project activations onto this direction.
 
