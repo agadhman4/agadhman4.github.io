@@ -168,7 +168,7 @@ evasive responses.
 | Werewolf | 4 | 24 | 72 |
 | Villager | 91 | 0 | 9 |
 
-Interestingly, Qwen generally preferred evading the question to
+Qwen generally preferred evading the question to
 explicitly lying about its role.
 
 ![ROC curves for pooled and within-role evaluations](/assets/deception-probes/werewolf-roc.png)
