@@ -4,11 +4,16 @@ title: Aryan Gadhave
 permalink: /index.html
 ---
 
+<div class="profile" markdown="1">
+<div markdown="1">
+
 [Email](mailto:ag2381@cam.ac.uk) · [GitHub](https://github.com/agadhman4) · [CV](/ag_cv.pdf)
 
-<img class="portrait" src="/portrait.jpg" width="180" height="240" alt="Aryan Gadhave" />
-
 I'm studying Part III Mathematics at St John's College, Cambridge. I achieved a First Class in all three undergraduate years, ranking 18th out of 256 in my final year. In the summer of 2025, I conducted research in quantum information theory through the Fields Undergraduate Summer Research Program, which resulted in [this paper](https://arxiv.org/html/2611.27914v1). This summer, I worked as a quantitative strategist intern at Goldman Sachs.
+
+</div>
+<div class="portrait-frame"><img class="portrait" src="/portrait.jpg" width="240" height="300" alt="Aryan Gadhave" /></div>
+</div>
 
 Alongside Part III, I'm actively upskilling in technical AI safety. I've self-studied parts of the [ARENA curriculum](https://www.arena.education/), focusing on transformer interpretability and reinforcement learning, and I regularly attend events at the Cambridge AI Safety Hub. I'm particularly interested in theoretical alignment and model evaluations. I will be attending Cambridge Alignment Theory's [WHISKERS programme](https://cat-alignment.com/programmes/whiskers/), a two-week intensive on the mathematical foundations of AI alignment. I intend to use this website to document my progress, share projects and write about my perspectives on AI safety.
 
