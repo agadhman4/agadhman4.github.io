@@ -15,6 +15,8 @@ I'm studying Part III Mathematics at St John's College, Cambridge. I achieved a 
 <div class="portrait-frame"><img class="portrait" src="/portrait.jpg" width="240" height="300" alt="Aryan Gadhave" /></div>
 </div>
 
+<p style="padding: .65em 1em; border-left: 3px solid var(--accent); background: var(--panel)"><strong style="color:var(--accent)">New</strong> &nbsp; <a href="/projects/factored-representations/">Transformers learn factored representations</a> · Video and notes</p>
+
 Alongside Part III, I'm actively upskilling in technical AI safety. I've self-studied parts of the [ARENA curriculum](https://www.arena.education/), focusing on transformer interpretability and reinforcement learning, and I regularly attend events at the Cambridge AI Safety Hub. I am attending CAT's [WHISKERS programme](https://cat-alignment.com/programmes/whiskers/), a two-week intensive on the mathematical foundations of AI alignment. I'm particularly interested in mechanistic estimation and computational mechanics, and am currently working through the research agendas of ARC and Simplex. I intend to use this website to document my progress, share projects and write about my perspectives on AI safety. 
 
 A list of the mathematics courses I've taken can be found [here](/courses.html).
