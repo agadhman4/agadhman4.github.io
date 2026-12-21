@@ -32,8 +32,6 @@ A small-scale replication and extension of Apollo Research's deception detection
 
 ### [Transformers learn factored representations](/projects/factored-representations/)
 
-Can a transformer recover five hidden processes from a single sequence of integers?
-
 [Watch the walkthrough and read the notes](/projects/factored-representations/) · [Paper](https://arxiv.org/abs/2602.02385)
 
 ---
