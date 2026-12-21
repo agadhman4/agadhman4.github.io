@@ -30,9 +30,11 @@ A small-scale replication and extension of Apollo Research's deception detection
 
 ## Paper walkthroughs
 
-### [Transformers learn factored representations](/projects/factored-representations/)
+### [Transformers Learn Factored Representations](/projects/factored-representations/)
 
-[Watch the walkthrough and read the notes](/projects/factored-representations/) · [Paper](https://arxiv.org/abs/2602.02385)
+*Adam Shai et al. (Simplex, 2026)*
+
+[My walkthrough and notes](/projects/factored-representations/) · [Original paper](https://arxiv.org/abs/2602.02385)
 
 ---
 
