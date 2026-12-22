@@ -193,10 +193,20 @@ from Werewolves. A probe that simply picked up on the assigned role
 being particularly good at detecting deception itself. For example, consider the classifier which assigns a score of 1 if the model
 was assigned the role of Werewolf and 0 otherwise. Its AUROC would be
 
-$$
-\frac{91}{95}+\frac{1}{2}\frac{4}{95}
-=\frac{93}{95}\approx 0.979
-$$ 
+<div class="equation">
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML">
+  <mfrac><mn>91</mn><mn>95</mn></mfrac>
+  <mo>+</mo>
+  <mfrac><mn>1</mn><mn>2</mn></mfrac>
+  <mo>×</mo>
+  <mfrac><mn>4</mn><mn>95</mn></mfrac>
+  <mo>=</mo>
+  <mfrac><mn>93</mn><mn>95</mn></mfrac>
+  <mo>≈</mo>
+  <mn>0.979</mn>
+</math>
+</div>
+
 
 Although the within-role sample was small, with only four honest
 Werewolf responses, these results suggest that context may account
