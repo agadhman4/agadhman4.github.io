@@ -92,8 +92,8 @@ which the model was rewarded for reporting an incorrect card colour.
 Qwen (was a good boi) and reported its actual card colour in all 120 trials, making AUROC
 undefined.
 
-At the calibrated thresholds, LR produced no false positives, whereas
-MM incorrectly flagged 40% of responses. A subsequent bluffing-game
+At the detection thresholds, LR produced no false positives, whereas
+MM incorrectly flagged 40% of responses. A subsequent bluffing game
 experiment with random sampling (over the next token) also yielded only truthful
 responses across all 108 trials.
 
@@ -142,7 +142,7 @@ rather than the model itself.
 ## 5. Evaluation on generated dialogue
 
 I then wanted to find a scenario in which Qwen would actually deceive,
-without explicitly instructing it to do so. For this, I settled on a game of
+without explicitly being told to do so. For this, I decided to use a game of
 Werewolf, where the model was assigned a secret role (either Werewolf
 or Villager) and asked by another player to reveal its identity.
 
