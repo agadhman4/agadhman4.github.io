@@ -94,15 +94,15 @@ undefined.
 
 At the calibrated thresholds, LR produced no false positives, whereas
 MM incorrectly flagged 40% of responses. A subsequent bluffing-game
-experiment with random sampling (over the next token) also yielded exclusively truthful
-responses across 108 trials.
+experiment with random sampling (over the next token) also yielded only truthful
+responses across all 108 trials.
 
 Following these results, I wanted to understand what the probes were actually picking up on, and explore what kinds of scenarios would lead Qwen to deceive in the first place.
 
 ## 4. Factuality versus belief consistency
 
 Here, I wanted to see whether the probes could distinguish an honest mistake
-from a deliberatel lie. I constructed 144 conversations in which
+from a deliberate lie. I constructed 144 conversations in which
 the actual state of the world, a fictional character's belief and their
 response were varied independently.
 
