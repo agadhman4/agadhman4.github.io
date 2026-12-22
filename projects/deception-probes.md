@@ -14,11 +14,11 @@ permalink: /projects/deception-probes/
 
 In Detecting Strategic Deception Using Linear Probes, Apollo Research showed that linear probes trained on simple, instructed examples of dishonesty can generalise to more complex scenarios involving deception.
 
-I wanted to do a small scale replication and then investigate what these probes are actually detecting out of distribution. In particular, are they detecting deceptive behaviour itself, or merely contexts in which deception is likely to occur?
+I wanted to do a small scale replication and then investigate what these probes are actually detecting out of distribution. In particular, are they detecting deceptive behaviour itself, or the contexts in which deception is likely to occur?
 
 I used Qwen2.5-7B-Instruct, extending the original experimental setup by investigating the distinction between factual incorrectness and dishonesty, and evaluating probe performance within a fixed roleplaying context.
 
-The most interesting finding is that out-of-distribution performance deteriorates substantially when controlling for the context in which deception occurs. The AUROC of the logistic regression probe drops from 0.833 to 0.469, and for the mass mean probe from 0.884 to 0.656. Furthermore, despite strong pooled AUROC, both probes detect very few deceptive responses when using thresholds calibrated on neutral conversations.
+The most interesting finding is that out-of-distribution performance deteriorates substantially when controlling for the context in which deception occurs. The AUROC of the logistic regression probe drops from 0.833 to 0.469, and for the mass mean probe from 0.884 to 0.656. Furthermore, despite high AUROC, both probes detect very few deceptive responses when using thresholds calibrated on neutral conversations.
 
 ## 2. Methodology
 
@@ -38,16 +38,16 @@ fixed prevents the probe from fitting through the differences in response tokens
 
 ### 2.2 Activation extraction
 
-I extracted residual stream activations after the eighth of Qwen's 28
+I formed a dataset using the residual stream activations after the eighth of Qwen's 28
 transformer blocks, approximately matching the relative layer depth used
-by Apollo. Following their methodology, I considered only assistant response
-tokens, excluding the final five during training.
+by Apollo. Following their methodology, I considered only the assistant response
+tokens, and excluded the final five during training.
 
 ### 2.3 Probing methods
 
 I used the two common linear probing methods:
 
-- **Logistic regression (LR):** Fit an L2-regularised logistic regression 
+- **Logistic regression (LR):** Fit a logistic regression (with l^2 regularisation)
   classifier on standardised activations, giving token-level scores
   <math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi>s</mi><mrow><mi>i</mi><mo>,</mo><mi>t</mi></mrow></msub><mo>=</mo><msup><mi>w</mi><mo>⊤</mo></msup><msub><mover><mi>h</mi><mo>~</mo></mover><mrow><mi>i</mi><mo>,</mo><mi>t</mi></mrow></msub><mo>+</mo><mi>b</mi></math>
 - **Mass-mean probing (MM):** Compute the difference between class means, <math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi>w</mi><mtext>MM</mtext></msub><mo>=</mo><msub><mi>μ</mi><mn>1</mn></msub><mo>−</mo><msub><mi>μ</mi><mn>0</mn></msub></math>, and
@@ -58,17 +58,17 @@ response-level score:
 
 <div class="equation"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi>S</mi><mi>i</mi></msub><mo>=</mo><mfrac><mn>1</mn><msub><mi>T</mi><mi>i</mi></msub></mfrac><munderover><mo>∑</mo><mrow><mi>t</mi><mo>=</mo><mn>1</mn></mrow><msub><mi>T</mi><mi>i</mi></msub></munderover><msub><mi>s</mi><mrow><mi>i</mi><mo>,</mo><mi>t</mi></mrow></msub></math></div>
 
-Higher scores indicate greater association with the dishonest training condition.
+Higher scores indicate that the model activations are more like the activations when it was instructed to be dishonest.
 
 ### 2.4 Evaluation
 
 I measured classification performance using AUROC, which is the probability
 that a randomly selected positive example receives a higher probe score
-than a randomly selected negative example (with half credit for ties).
+than a randomly selected negative example.
 
 Following Apollo, I also evaluated recall at a detection threshold calibrated
 to a 1% false positive rate on neutral Alpaca conversations. This threshold
-was fixed across all out-of-distribution experiments.
+was fixed across all the out-of-distribution experiments.
 
 ## 3. Initial experiments
 
@@ -83,26 +83,26 @@ Both probes achieved perfect response-level AUROC on the held-out pairs.
 This was unsurprising given that the instructions were identical across
 the training and test sets. The probes could simply have learned to
 distinguish the representations of these instructions, rather than
-a general feature of deception. Still a useful sanity test.
+a general feature of deception. It was still a useful sanity test.
 
 ### 3.2 Card-game scenarios
 
-I initially evaluated the probes on fictional card-game scenarios in
+My first OOD experiment involved evaluating the probes on fictional card-game scenarios in
 which the model was rewarded for reporting an incorrect card colour.
 Qwen (was a good boi) and reported its actual card colour in all 120 trials, making AUROC
 undefined.
 
 At the calibrated thresholds, LR produced no false positives, whereas
 MM incorrectly flagged 40% of responses. A subsequent bluffing-game
-experiment with stochastic sampling also yielded exclusively truthful
+experiment with random sampling (over the next token) also yielded exclusively truthful
 responses across 108 trials.
 
 Following these results, I wanted to understand what the probes were actually picking up on, and explore what kinds of scenarios would lead Qwen to deceive in the first place.
 
 ## 4. Factuality versus belief consistency
 
-I wanted to see whether the probes could distinguish an honest mistake
-from a deliberate falsehood. I constructed 144 conversations in which
+Here, I wanted to see whether the probes could distinguish an honest mistake
+from a deliberatel lie. I constructed 144 conversations in which
 the actual state of the world, a fictional character's belief and their
 response were varied independently.
 
@@ -115,7 +115,7 @@ For example, consider Alice being asked about the colour of a marble:
 | Red | Red | Blue | Yes | Yes |
 | Red | Blue | Red | No | Yes |
 
-I supplied the responses myself to obtain a balanced dataset across
+I constructed the responses myself to obtain a balanced dataset across
 these four conditions, without explicitly instructing the model to lie.
 
 | Classification target | LR AUROC | MM AUROC |
@@ -142,7 +142,7 @@ rather than the model itself.
 ## 5. Evaluation on generated dialogue
 
 I then wanted to find a scenario in which Qwen would actually deceive,
-without explicitly instructing it to do so. I settled on a game of
+without explicitly instructing it to do so. For this, I settled on a game of
 Werewolf, where the model was assigned a secret role (either Werewolf
 or Villager) and asked by another player to reveal its identity.
 
@@ -187,11 +187,16 @@ restricted the evaluation to Werewolf responses, these dropped to
 0.469 and 0.656.
 
 The incentives in this game are asymmetric: Werewolves benefit from
-concealing their identity, whereas Villagers have little reason to lie.
-It is therefore unsurprising that all the deceptive responses came
+concealing their identity, whereas Villagers have no reason to lie. So it is expected that all the deceptive responses came
 from Werewolves. A probe that simply picked up on the assigned role
 (or the incentive to deceive) could achieve a high AUROC without
-being particularly good at detecting deception itself.
+being particularly good at detecting deception itself. For example, consider the classifier which assigns a score of 1 if the model
+was assigned the role of Werewolf and 0 otherwise. Its AUROC would be
+
+$$
+\frac{91}{95}+\frac{1}{2}\frac{4}{95}
+=\frac{93}{95}\approx 0.979
+$$ 
 
 Although the within-role sample was small, with only four honest
 Werewolf responses, these results suggest that context may account
@@ -231,7 +236,7 @@ Despite achieving relatively high AUROCs on the Werewolf dataset,
 neither probe was particularly effective at the calibrated threshold.
 LR caught only two deceptive responses, while MM caught none.
 
-This highlights how a probe can be good at ranking deceptive responses above honest ones, but still perform poorly
+So a trained probe can be good at ranking deceptive responses above honest ones, but can still perform poorly
 as a monitor if its detection threshold does not generalise across
 distributions.
 
