@@ -32,6 +32,10 @@ A small-scale replication and extension of Apollo Research's deception detection
 
 ### [Fisher Information and the Geometry of Memorisation](https://www.youtube.com/watch?v=3C9RIfM9CsE)
 
+*Daniel T. Bernstein et al. (NeurIPS, 2026)*
+
+[My walkthrough](https://www.youtube.com/watch?v=3C9RIfM9CsE) · [Original paper](https://arxiv.org/abs/2610.16161)
+
 ### [Transformers Learn Factored Representations](/projects/factored-representations/)
 
 *Adam Shai et al. (Simplex, 2026)*
